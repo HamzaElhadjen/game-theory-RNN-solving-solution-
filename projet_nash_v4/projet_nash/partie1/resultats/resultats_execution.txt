@@ -1,0 +1,274 @@
+
+==========================================================================================
+Partie 1 - exécution du 16/12/2026 01:20   (RAPIDE = False, 6 processus)
+==========================================================================================
+
+==========================================================================================
+1.1 Jeux classiques : tous les équilibres (énumération) et un équilibre par méthode existante
+==========================================================================================
+
+Pierre-papier-ciseaux (3x3) : 1 équilibre(s), conforme à la théorie : True
+   énumération   p = [0.3333 0.3333 0.3333]  q = [0.3333 0.3333 0.3333]
+   optimization  p = [0.3333 0.3333 0.3333]  q = [0.3333 0.3333 0.3333]  regret = 5.6e-17
+   lemke-howson  p = [0.3333 0.3333 0.3333]  q = [0.3333 0.3333 0.3333]  regret = 5.6e-17
+   qre           p = [0.3333 0.3333 0.3333]  q = [0.3333 0.3333 0.3333]  regret = 5.6e-17
+   hybrid        p = [0.3333 0.3333 0.3333]  q = [0.3333 0.3333 0.3333]  regret = 5.6e-17
+
+Matching pennies (2x2) : 1 équilibre(s), conforme à la théorie : True
+   énumération   p = [0.5 0.5]  q = [0.5 0.5]
+   optimization  p = [0.5 0.5]  q = [0.5 0.5]  regret = 0.0e+00
+   lemke-howson  p = [0.5 0.5]  q = [0.5 0.5]  regret = 1.7e-16
+   qre           p = [0.5 0.5]  q = [0.5 0.5]  regret = 0.0e+00
+   hybrid        p = [0.5 0.5]  q = [0.5 0.5]  regret = 0.0e+00
+
+Dilemme du prisonnier (2x2) : 1 équilibre(s), conforme à la théorie : True
+   énumération   p = [0. 1.]  q = [0. 1.]
+   optimization  p = [0. 1.]  q = [0. 1.]  regret = 0.0e+00
+   lemke-howson  p = [0. 1.]  q = [0. 1.]  regret = 0.0e+00
+   qre           p = [0. 1.]  q = [0. 1.]  regret = 0.0e+00
+   hybrid        p = [0. 1.]  q = [0. 1.]  regret = 0.0e+00
+
+Bataille des sexes (2x2) : 3 équilibre(s), conforme à la théorie : True
+   énumération   p = [1. 0.]  q = [1. 0.]
+   énumération   p = [0. 1.]  q = [0. 1.]
+   énumération   p = [0.6 0.4]  q = [0.4 0.6]
+   optimization  p = [0.6 0.4]  q = [0.4 0.6]  regret = 2.2e-16
+   lemke-howson  p = [1. 0.]  q = [1. 0.]  regret = 0.0e+00
+   qre           p = [0.6 0.4]  q = [0.4 0.6]  regret = 2.2e-16
+   hybrid        p = [1. 0.]  q = [1. 0.]  regret = 0.0e+00
+
+Chicken (faucon-colombe) (2x2) : 3 équilibre(s), conforme à la théorie : True
+   énumération   p = [1. 0.]  q = [0. 1.]
+   énumération   p = [0. 1.]  q = [1. 0.]
+   énumération   p = [0.9 0.1]  q = [0.9 0.1]
+   optimization  p = [0.9 0.1]  q = [0.9 0.1]  regret = 4.2e-17
+   lemke-howson  p = [1. 0.]  q = [0. 1.]  regret = 0.0e+00
+   qre           p = [0.9 0.1]  q = [0.9 0.1]  regret = 4.2e-17
+   hybrid        p = [1. 0.]  q = [0. 1.]  regret = 0.0e+00
+
+Chasse au cerf (2x2) : 3 équilibre(s), conforme à la théorie : True
+   énumération   p = [1. 0.]  q = [1. 0.]
+   énumération   p = [0. 1.]  q = [0. 1.]
+   énumération   p = [0.6667 0.3333]  q = [0.6667 0.3333]
+   optimization  p = [0.6667 0.3333]  q = [0.6667 0.3333]  regret = 0.0e+00
+   lemke-howson  p = [1. 0.]  q = [1. 0.]  regret = 0.0e+00
+   qre           p = [0. 1.]  q = [0. 1.]  regret = 0.0e+00
+   hybrid        p = [1. 0.]  q = [1. 0.]  regret = 0.0e+00
+
+Pierre-papier-ciseaux-lézard-Spock (5x5) : 1 équilibre(s), conforme à la théorie : True
+   énumération   p = [0.2 0.2 0.2 0.2 0.2]  q = [0.2 0.2 0.2 0.2 0.2]
+   optimization  p = [0.2 0.2 0.2 0.2 0.2]  q = [0.2 0.2 0.2 0.2 0.2]  regret = 1.4e-16
+   lemke-howson  p = [0.2 0.2 0.2 0.2 0.2]  q = [0.2 0.2 0.2 0.2 0.2]  regret = 1.1e-16
+   qre           p = [0.2 0.2 0.2 0.2 0.2]  q = [0.2 0.2 0.2 0.2 0.2]  regret = 1.4e-16
+   hybrid        p = [0.2 0.2 0.2 0.2 0.2]  q = [0.2 0.2 0.2 0.2 0.2]  regret = 1.4e-16
+
+==========================================================================================
+1.2 Comparaison avec nashpy (vertex_enumeration) sur 200 jeux aléatoires 2x2 .. 5x5
+==========================================================================================
+   ensembles d'équilibres identiques : 200/200
+
+==========================================================================================
+1.3 Stabilité sous perturbation et invariance par permutation (100 jeux 8x8)
+==========================================================================================
+   enumeration   l'équilibre « saute » (> 0.1) :   0%    change après permutation :  10%
+   lemke-howson  l'équilibre « saute » (> 0.1) :   1%    change après permutation :  34%
+   hybrid        l'équilibre « saute » (> 0.1) :   1%    change après permutation :  22%
+   qre           l'équilibre « saute » (> 0.1) :   2%    change après permutation :   1%
+
+==========================================================================================
+1.4 Jeux rectangulaires (regret maximal) et jeux à somme nulle (valeur vs programmation linéaire)
+==========================================================================================
+     2x7   regret max : qre = 1.4e-17   hybride = 4.2e-17
+     7x2   regret max : qre = 9.2e-17   hybride = 9.2e-17
+     3x12  regret max : qre = 5.6e-17   hybride = 5.6e-17
+    15x4   regret max : qre = 1.1e-16   hybride = 1.1e-16
+    20x40  regret max : qre = 1.7e-16   hybride = 1.1e-16
+    60x25  regret max : qre = 1.4e-16   hybride = 1.7e-16
+   100x30  regret max : qre = 1.4e-16   hybride = 1.7e-16
+   somme nulle   5x5   |valeur - valeur LP| max = 3.4e-16
+   somme nulle  10x10  |valeur - valeur LP| max = 2.2e-16
+   somme nulle  20x20  |valeur - valeur LP| max = 4.6e-16
+   somme nulle  50x50  |valeur - valeur LP| max = 3.8e-14
+   somme nulle 100x100 |valeur - valeur LP| max = 6.3e-14
+
+==========================================================================================
+8. Toutes les méthodes sur les jeux classiques (équilibre trouvé ? lequel ?)
+==========================================================================================
+méthode                     Pierre-papier-  Matching penni  Dilemme du pri  Bataille des s  Chicken (fauco  Chasse au cerf  Pierre-papier-
+énumération supports              oui   2ms        oui   1ms        oui   0ms        oui   0ms        oui   0ms        oui   0ms        oui  16ms
+PNS                               oui   1ms        oui   0ms        oui   0ms        oui   0ms        oui   0ms        oui   0ms        oui   9ms
+Lemke-Howson                      oui   0ms        oui   0ms        oui   0ms        oui   0ms        oui   0ms        oui   0ms        oui   0ms
+MILP                              oui   3ms        oui   1ms        oui   1ms        oui   1ms        oui   2ms        oui   1ms        oui   2ms
+regret softmax (P1)               oui   1ms        oui   0ms        oui   3ms        oui   1ms        oui   2ms        oui   2ms        oui   0ms
+QRE (P1)                          oui   2ms        oui   2ms        oui   4ms        oui   5ms        oui   9ms        oui   6ms        oui   2ms
+hybride (P1)                      oui   1ms        oui   0ms        oui   0ms        oui   0ms        oui   0ms        oui   0ms        oui   1ms
+SLSQP                             oui   1ms        oui   1ms        oui   1ms        oui   1ms        oui   1ms        oui   1ms        oui   0ms
+trust-constr                      oui  14ms        oui   8ms        oui  14ms        oui  12ms        oui  14ms        oui  11ms        oui   9ms
+L-BFGS-B                          oui   1ms        oui   1ms        oui   1ms        oui   1ms        oui   2ms        oui   2ms        oui   1ms
+descente de gradient              oui   0ms        oui   0ms        oui   4ms        oui   6ms        oui   4ms        oui  11ms        oui   0ms
+gradient projeté                  oui   0ms        oui   0ms        oui   0ms        oui   1ms        oui   2ms        oui   0ms        oui   0ms
+gradient simultané                oui 136ms        oui 143ms        oui 125ms        oui 127ms        oui 126ms        oui 127ms        oui 129ms
+extragradient                     oui 250ms        oui 244ms        oui 249ms        oui 250ms        oui 251ms        oui 254ms        oui 262ms
+pénalisation quadratique          oui  13ms        oui   9ms        oui  10ms        oui  13ms        oui  26ms        oui  22ms        oui  16ms
+Lagrangien augmenté               oui   6ms        oui   7ms        oui   2ms        oui  10ms        oui  20ms        oui  14ms        oui   9ms
+LM Fischer-Burmeister             oui   3ms        oui   1ms        oui   1ms        oui   1ms        oui   1ms        oui   1ms        oui   1ms
+QRE + LM-FB                       oui   1ms        oui   1ms        oui   1ms        oui   1ms        oui   1ms        oui   1ms        oui   1ms
+L-BFGS + LM-FB                    oui   1ms        oui   1ms        oui   4ms        oui   1ms        oui   2ms        oui   2ms        oui   1ms
+lissage + LM                      oui   4ms        oui   3ms        oui   3ms        oui   3ms        oui   4ms        oui   8ms        oui   4ms
+hybride v2                        oui   1ms        oui   0ms        oui   0ms        oui   0ms        oui   0ms        oui   0ms        oui   0ms
+
+==========================================================================================
+9. Banc d'essai 2x2 -> 100x100 : % de jeux résolus (équilibre certifié) et temps médian
+==========================================================================================
+
+--- famille uniforme ---
+méthode                              2           3           4           5           6           8          10          15          20          30          50          75         100
+énumération supports       100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s 100%  0.00s           -           -           -           -           -           -
+PNS                        100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.04s 100%  0.00s 100%  0.00s
+Lemke-Howson               100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s 100%  0.02s 100%  0.12s
+MILP                       100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s 100%  0.01s 100%  0.07s 100%  0.12s 100%  0.40s  67%  2.87s   0%  5.01s           -           -           -
+regret softmax (P1)        100%  0.00s 100%  0.01s 100%  0.01s 100%  0.02s  90%  0.05s 100%  0.06s  90%  0.05s  83%  0.39s  33%  0.74s  50%  0.41s  25%  2.68s   0%  3.20s   0%  9.38s
+QRE (P1)                   100%  0.01s 100%  0.02s 100%  0.02s 100%  0.03s 100%  0.03s 100%  0.05s 100%  0.05s 100%  0.08s 100%  0.17s 100%  0.18s 100%  0.71s 100%  1.43s 100%  3.14s
+hybride (P1)               100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s 100%  0.00s 100%  0.00s
+SLSQP                      100%  0.00s 100%  0.00s  90%  0.01s  90%  0.00s  60%  0.02s  70%  0.04s  50%  0.06s  67%  0.07s  50%  0.25s  33%  0.66s  25%  3.74s   0% 15.02s   0% 15.05s
+trust-constr                90%  0.02s 100%  0.03s 100%  0.04s  90%  0.04s  80%  0.08s  90%  0.14s  80%  0.13s  83%  0.34s  50%  0.98s  83%  1.14s  25%  5.85s   0% 14.78s   0% 15.09s
+L-BFGS-B                   100%  0.00s 100%  0.00s  90%  0.01s  90%  0.01s  80%  0.03s  90%  0.05s  90%  0.07s 100%  0.09s  50%  0.33s  33%  0.58s  25%  0.90s   0%  1.15s   0%  4.05s
+descente de gradient       100%  0.01s 100%  0.46s 100%  0.51s  90%  0.49s  90%  1.06s  90%  2.42s  90%  1.24s  17%  3.99s  33%  3.56s  33%  3.77s   0%  3.74s   0%  4.16s   0% 11.23s
+gradient projeté           100%  0.00s 100%  0.02s  90%  0.12s  70%  0.55s  50%  2.86s  30%  5.01s  30%  5.02s  83%  3.89s  33%  5.02s   0%  5.05s           -           -           -
+gradient simultané         100%  0.20s 100%  0.21s  90%  0.21s 100%  0.21s 100%  0.22s  80%  0.25s  80%  0.23s  83%  0.23s  83%  0.22s  67%  0.51s  75%  0.21s  75%  0.23s  75%  1.29s
+extragradient              100%  0.39s 100%  0.42s 100%  0.46s 100%  0.45s 100%  0.41s  70%  0.45s  90%  0.46s  83%  0.50s  83%  0.48s  50%  1.00s  75%  0.68s 100%  0.52s 100%  2.56s
+pénalisation quadratique   100%  0.04s 100%  0.05s  90%  0.10s 100%  0.08s  70%  0.10s  80%  0.25s  90%  0.25s  67%  0.70s  83%  0.97s 100%  1.79s  50%  8.08s   0% 14.12s   0% 15.01s
+Lagrangien augmenté        100%  0.02s 100%  0.03s  90%  0.05s 100%  0.05s  80%  0.06s  80%  0.11s  90%  0.14s 100%  0.23s  50%  0.78s  83%  1.11s 100%  3.64s  25%  9.46s   0% 15.00s
+LM Fischer-Burmeister      100%  0.00s 100%  0.00s  90%  0.01s 100%  0.01s  80%  0.04s  70%  0.31s  70%  0.07s  83%  0.28s  17%  0.88s   0%  1.14s   0%  1.63s   0%  2.43s   0%  3.91s
+QRE + LM-FB                100%  0.00s 100%  0.01s 100%  0.01s 100%  0.02s  90%  0.00s 100%  0.03s 100%  0.04s 100%  0.07s  83%  0.14s 100%  0.13s 100%  0.79s 100%  0.78s 100%  3.34s
+L-BFGS + LM-FB             100%  0.00s 100%  0.01s 100%  0.01s  90%  0.01s  90%  0.04s 100%  0.04s  90%  0.10s  50%  0.42s  83%  0.35s  83%  0.42s   0%  2.03s  25%  3.03s   0%  5.37s
+lissage + LM               100%  0.01s 100%  0.01s  80%  0.01s  90%  0.02s  70%  0.02s  60%  0.03s  70%  0.03s  50%  0.25s  50%  0.40s  33%  0.70s  75%  0.12s  25%  1.93s   0%  3.07s
+hybride v2                 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s 100%  0.00s 100%  0.00s
+
+--- famille covariant ---
+méthode                              2           3           4           5           6           8          10          15          20          30          50          75         100
+énumération supports       100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s 100%  0.22s  50%  4.04s           -           -           -           -           -           -
+PNS                        100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.02s 100%  1.02s   0%  5.01s   0%  5.01s           -           -           -           -
+Lemke-Howson               100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s 100%  0.04s 100%  0.17s 100%  0.49s
+MILP                       100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.02s 100%  0.14s 100%  0.26s 100%  1.85s   0%  5.01s           -           -           -           -
+regret softmax (P1)        100%  0.00s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.03s 100%  0.03s  83%  0.34s  67%  1.23s  17%  3.34s   0%  4.83s   0%  5.34s   0% 13.06s
+QRE (P1)                   100%  0.01s 100%  0.01s 100%  0.02s 100%  0.02s 100%  0.04s 100%  0.03s 100%  0.04s 100%  0.05s 100%  0.07s 100%  0.08s 100%  0.33s 100%  0.40s 100%  1.72s
+hybride (P1)               100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s 100%  0.05s 100%  0.14s 100%  0.45s
+SLSQP                      100%  0.00s 100%  0.00s  90%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s  67%  0.02s  83%  0.13s  83%  0.47s   0%  5.90s  25% 12.54s   0% 15.03s
+trust-constr               100%  0.02s 100%  0.03s 100%  0.03s 100%  0.03s 100%  0.03s 100%  0.04s  90%  0.04s  83%  0.11s  67%  0.89s  67%  0.44s  25%  4.14s   0% 10.48s   0% 15.11s
+L-BFGS-B                   100%  0.00s 100%  0.00s  90%  0.01s 100%  0.01s 100%  0.01s 100%  0.02s  90%  0.02s  83%  0.07s  67%  0.12s  83%  0.19s   0%  0.80s   0%  1.12s   0%  3.87s
+descente de gradient       100%  0.00s 100%  0.40s 100%  0.47s 100%  0.47s  80%  0.55s  70%  0.54s  80%  0.52s  17%  3.83s  17%  3.59s   0%  4.11s   0%  3.96s   0%  4.05s   0% 11.27s
+gradient projeté           100%  0.00s 100%  0.06s  90%  0.02s 100%  0.05s  90%  0.54s  80%  0.19s  90%  0.48s  50%  2.39s  33%  4.70s  33%  4.20s   0%  4.59s   0%  4.54s   0% 12.22s
+gradient simultané         100%  0.23s 100%  0.20s 100%  0.19s  80%  0.19s  70%  0.23s  70%  0.24s  40%  0.73s  17%  0.87s  17%  0.86s   0%  0.93s   0%  0.92s   0%  1.14s   0%  2.83s
+extragradient              100%  0.36s 100%  0.41s 100%  0.42s 100%  0.42s  90%  0.45s  90%  0.43s  80%  0.44s  50%  0.92s  33%  1.53s  17%  1.68s   0%  1.84s   0%  2.09s   0%  4.88s
+pénalisation quadratique   100%  0.03s 100%  0.05s 100%  0.05s 100%  0.06s 100%  0.07s  90%  0.12s  90%  0.14s 100%  0.35s 100%  0.67s  67%  2.72s  25% 14.30s   0% 15.00s           -
+Lagrangien augmenté        100%  0.01s 100%  0.02s 100%  0.03s 100%  0.03s 100%  0.05s  90%  0.08s 100%  0.09s 100%  0.21s  83%  0.61s  67%  1.52s  25%  8.74s  25% 15.00s  25% 15.01s
+LM Fischer-Burmeister      100%  0.00s 100%  0.00s  90%  0.00s 100%  0.00s 100%  0.01s 100%  0.01s  90%  0.01s  83%  0.12s  83%  0.12s  83%  0.23s   0%  1.62s   0%  2.41s   0%  3.95s
+QRE + LM-FB                100%  0.00s 100%  0.01s 100%  0.02s 100%  0.02s 100%  0.03s 100%  0.03s 100%  0.04s 100%  0.05s 100%  0.08s 100%  0.09s 100%  0.24s 100%  0.65s 100%  2.59s
+L-BFGS + LM-FB             100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.02s 100%  0.08s  67%  0.70s  25%  2.00s  25%  3.04s   0%  5.45s
+lissage + LM               100%  0.01s 100%  0.01s  90%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s  83%  0.02s  83%  0.03s  50%  0.28s  50%  0.56s   0%  1.52s   0%  2.79s
+hybride v2                 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s 100%  0.04s 100%  0.16s 100%  0.46s
+
+--- famille somme_nulle ---
+méthode                              2           3           4           5           6           8          10          15          20          30          50          75         100
+énumération supports       100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s 100%  0.03s 100%  0.38s  50%  4.82s           -           -           -           -           -           -
+PNS                        100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.11s 100%  1.41s   0%  5.00s   0%  5.01s           -           -           -           -
+Lemke-Howson               100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s 100%  0.03s 100%  0.07s 100%  0.14s
+MILP                       100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s 100%  0.02s 100%  0.14s 100%  0.30s 100%  1.15s  17%  5.00s   0%  5.01s           -           -           -
+regret softmax (P1)        100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.02s 100%  0.04s 100%  0.03s 100%  0.08s  83%  0.53s  50%  2.00s   0%  5.06s   0%  5.72s   0% 13.00s
+QRE (P1)                   100%  0.01s 100%  0.01s 100%  0.02s 100%  0.03s 100%  0.03s 100%  0.04s 100%  0.04s 100%  0.04s 100%  0.06s 100%  0.08s 100%  0.16s 100%  0.34s 100%  1.05s
+hybride (P1)               100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s 100%  0.02s 100%  0.07s 100%  0.14s
+SLSQP                      100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s 100%  0.02s 100%  0.05s 100%  0.27s 100%  0.86s 100%  1.91s
+trust-constr               100%  0.02s 100%  0.02s 100%  0.02s 100%  0.03s 100%  0.03s 100%  0.03s 100%  0.03s 100%  0.06s 100%  0.13s 100%  0.29s  50%  1.60s  25%  6.33s   0% 13.68s
+L-BFGS-B                   100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s 100%  0.01s 100%  0.02s 100%  0.02s 100%  0.04s 100%  0.09s 100%  0.08s  75%  0.29s  25%  1.25s  25%  3.28s
+descente de gradient       100%  0.00s 100%  0.42s 100%  0.48s  90%  0.51s 100%  0.55s  90%  0.49s  80%  0.49s  67%  0.51s   0%  3.95s  17%  3.83s   0%  3.53s   0%  3.77s   0% 11.24s
+gradient projeté           100%  0.00s 100%  0.01s 100%  0.05s  90%  0.37s 100%  0.49s 100%  0.53s 100%  0.59s 100%  0.58s  83%  0.60s  83%  0.78s   0%  3.98s   0%  4.58s   0% 12.20s
+gradient simultané         100%  0.19s  90%  0.23s  90%  0.23s  80%  0.23s  50%  0.51s  20%  0.88s  30%  0.84s   0%  0.92s   0%  0.89s   0%  0.85s   0%  0.99s   0%  1.07s   0%  2.94s
+extragradient              100%  0.40s 100%  0.45s 100%  0.40s 100%  0.41s 100%  0.44s 100%  0.41s 100%  0.41s 100%  0.43s 100%  0.39s 100%  0.43s 100%  0.46s  75%  0.52s 100%  1.16s
+pénalisation quadratique   100%  0.03s 100%  0.04s 100%  0.04s 100%  0.06s 100%  0.09s 100%  0.13s 100%  0.12s 100%  0.21s 100%  0.45s 100%  0.47s 100%  1.70s  75%  2.90s  25% 15.02s
+Lagrangien augmenté        100%  0.01s 100%  0.02s 100%  0.03s 100%  0.04s 100%  0.04s 100%  0.05s 100%  0.05s 100%  0.08s 100%  0.13s 100%  0.16s 100%  0.71s 100%  1.42s 100%  2.32s
+LM Fischer-Burmeister      100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s 100%  0.01s 100%  0.33s 100%  0.10s 100%  0.10s
+QRE + LM-FB                100%  0.00s 100%  0.01s 100%  0.02s 100%  0.02s 100%  0.03s 100%  0.04s 100%  0.04s 100%  0.04s 100%  0.06s 100%  0.09s 100%  0.17s 100%  0.52s 100%  0.95s
+L-BFGS + LM-FB             100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.02s 100%  0.02s 100%  0.05s 100%  0.19s  75%  1.68s
+lissage + LM               100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.02s 100%  0.02s 100%  0.03s 100%  0.06s 100%  0.12s 100%  0.17s
+hybride v2                 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s 100%  0.02s 100%  0.07s 100%  0.16s
+
+--- famille entier ---
+méthode                              2           3           4           5           6           8          10          15          20          30          50          75         100
+énumération supports       100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s           -           -           -           -           -           -
+PNS                        100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s
+Lemke-Howson               100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s
+MILP                       100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s 100%  0.01s 100%  0.04s 100%  0.16s 100%  0.33s 100%  0.88s 100%  0.77s 100%  1.47s 100%  5.00s
+regret softmax (P1)        100%  0.00s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.02s 100%  0.02s 100%  0.04s 100%  0.08s 100%  0.25s 100%  0.69s 100%  0.83s 100%  2.87s
+QRE (P1)                   100%  0.01s 100%  0.05s 100%  0.04s 100%  0.12s 100%  0.13s 100%  0.10s 100%  0.29s 100%  0.34s 100%  0.46s 100%  0.29s 100%  0.68s 100%  4.38s 100%  5.39s
+hybride (P1)               100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s
+SLSQP                      100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s  90%  0.01s 100%  0.01s  83%  0.04s  67%  0.10s  67%  0.50s   0%  5.33s  25% 15.02s   0% 15.05s
+trust-constr               100%  0.02s 100%  0.04s 100%  0.04s 100%  0.05s 100%  0.06s 100%  0.08s 100%  0.08s 100%  0.13s 100%  0.45s  67%  1.94s  25%  6.03s  25% 14.51s   0% 15.10s
+L-BFGS-B                   100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s  90%  0.01s 100%  0.02s 100%  0.03s 100%  0.15s  17%  0.57s   0%  0.92s   0%  1.58s   0%  4.25s
+descente de gradient       100%  0.01s 100%  0.24s 100%  0.46s 100%  0.50s 100%  0.51s 100%  0.55s 100%  0.51s 100%  1.06s 100%  0.99s  50%  3.17s  75%  2.85s  50%  3.50s  75%  5.47s
+gradient projeté           100%  0.00s 100%  0.00s 100%  0.01s 100%  0.05s 100%  0.04s  80%  0.56s  70%  0.73s  67%  0.51s  67%  2.52s  17%  5.09s  25%  6.12s   0%  5.22s   0% 12.69s
+gradient simultané         100%  0.21s 100%  0.20s 100%  0.23s 100%  0.24s 100%  0.22s  90%  0.23s  90%  0.23s 100%  0.25s 100%  0.24s 100%  0.23s 100%  0.22s 100%  0.26s 100%  0.66s
+extragradient              100%  0.38s 100%  0.44s 100%  0.42s 100%  0.41s 100%  0.43s 100%  0.43s 100%  0.42s 100%  0.42s 100%  0.45s 100%  0.47s 100%  0.43s 100%  0.50s 100%  1.23s
+pénalisation quadratique   100%  0.03s 100%  0.06s 100%  0.08s 100%  0.08s 100%  0.09s 100%  0.12s 100%  0.15s 100%  0.21s 100%  0.41s 100%  1.03s  75%  3.80s  75% 10.97s  25% 15.00s
+Lagrangien augmenté        100%  0.01s 100%  0.02s 100%  0.02s 100%  0.02s 100%  0.05s 100%  0.10s 100%  0.09s 100%  0.16s 100%  0.36s  83%  0.85s 100%  3.53s  25% 10.22s  75%  9.53s
+LM Fischer-Burmeister      100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.07s  83%  0.37s  67%  0.55s  33%  1.00s  25%  1.64s  25%  2.52s  50%  2.89s
+QRE + LM-FB                100%  0.00s 100%  0.00s 100%  0.01s 100%  0.00s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.03s 100%  0.02s 100%  0.04s 100%  0.14s 100%  0.09s
+L-BFGS + LM-FB             100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.01s 100%  0.02s 100%  0.02s 100%  0.10s 100%  0.87s 100%  1.14s 100%  0.83s
+lissage + LM               100%  0.01s 100%  0.01s 100%  0.01s 100%  0.02s 100%  0.03s 100%  0.06s 100%  0.05s 100%  0.05s  83%  0.08s  67%  0.08s  50%  0.71s  25%  1.67s  75%  0.31s
+hybride v2                 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.00s 100%  0.01s
+
+Banc d'essai terminé en 25.9 min -> C:\Users\hamza\OneDrive\Bureau\v\projet_nash_v4\projet_nash\partie1\resultats\banc_essai.json
+  figure -> C:\Users\hamza\OneDrive\Bureau\v\projet_nash_v4\projet_nash\partie1\resultats\figures\fig01_reussite_par_taille.png
+  figure -> C:\Users\hamza\OneDrive\Bureau\v\projet_nash_v4\projet_nash\partie1\resultats\figures\fig02_carte_reussite.png
+  figure -> C:\Users\hamza\OneDrive\Bureau\v\projet_nash_v4\projet_nash\partie1\resultats\figures\fig03_temps_par_taille.png
+  figure -> C:\Users\hamza\OneDrive\Bureau\v\projet_nash_v4\projet_nash\partie1\resultats\figures\fig04_compromis_grands_jeux.png
+  figure -> C:\Users\hamza\OneDrive\Bureau\v\projet_nash_v4\projet_nash\partie1\resultats\figures\fig05_regret_avant_certification.png
+  figure -> C:\Users\hamza\OneDrive\Bureau\v\projet_nash_v4\projet_nash\partie1\resultats\figures\fig06_convergence_un_depart.png
+  figure -> C:\Users\hamza\OneDrive\Bureau\v\projet_nash_v4\projet_nash\partie1\resultats\figures\fig07_qre_contre_qre_lm.png
+  figure -> C:\Users\hamza\OneDrive\Bureau\v\projet_nash_v4\projet_nash\partie1\resultats\figures\fig08_meilleures_reponses_2x2.png
+  figure -> C:\Users\hamza\OneDrive\Bureau\v\projet_nash_v4\projet_nash\partie1\resultats\figures\fig09_matrices_et_equilibres.png
+  figure -> C:\Users\hamza\OneDrive\Bureau\v\projet_nash_v4\projet_nash\partie1\resultats\figures\fig10_minima_locaux_regret.png
+  figure -> C:\Users\hamza\OneDrive\Bureau\v\projet_nash_v4\projet_nash\partie1\resultats\figures\fig11_trajectoires_simplexe.png
+  figure -> C:\Users\hamza\OneDrive\Bureau\v\projet_nash_v4\projet_nash\partie1\resultats\figures\fig12_explosion_supports.png
+  figure -> C:\Users\hamza\OneDrive\Bureau\v\projet_nash_v4\projet_nash\partie1\resultats\figures\fig13_validation_stabilite.png
+
+==========================================================================================
+11. Classement des méthodes (toutes familles)
+==========================================================================================
+rang  méthode                    catégorie         réussite 2..100  réussite n>=30  temps méd. n>=30
+   1  hybride v2                 hybride                      100%            100%             0.01s
+   2  hybride (P1)               existante                    100%            100%             0.01s
+   3  Lemke-Howson               existante                    100%            100%             0.01s
+   4  QRE (P1)                   existante                    100%            100%             0.54s
+   5  QRE + LM-FB                hybride                       99%            100%             0.20s
+   6  L-BFGS + LM-FB             hybride                       87%             62%             1.01s
+   7  Lagrangien augmenté        pénalisation                  86%             65%             3.58s
+   8  extragradient              gradient                      86%             70%             0.84s
+   9  pénalisation quadratique   pénalisation                  82%             51%             8.08s
+  10  lissage + LM               hybride                       80%             53%             0.44s
+  11  PNS                        existante                     77%             50%             0.00s
+  12  regret softmax (P1)        existante                     76%             34%             3.27s
+  13  LM Fischer-Burmeister      complémentarité               75%             39%             1.63s
+  14  SLSQP                      contraintes                   75%             41%             4.53s
+  15  trust-constr               contraintes                   75%             31%             6.18s
+  16  L-BFGS-B                   contraintes                   73%             24%             1.02s
+  17  MILP                       existante                     73%             25%             3.24s
+  18  gradient simultané         gradient                      66%             43%             0.88s
+  19  descente de gradient       gradient                      63%             19%             3.90s
+  20  gradient projeté           gradient                      60%             10%             5.05s
+  21  énumération supports       existante                     52%              0%              infs
+
+==========================================================================================
+Lecture automatique des résultats
+==========================================================================================
+- Méthode retenue (meilleure réussite, puis plus rapide) : hybride v2 (100% des jeux, 0.01 s médian sur n >= 30).
+- Meilleur optimiseur « pur » ajouté : Lagrangien augmenté (86%) ; le moins bon : gradient projeté (60%).
+- QRE + LM-FB contre QRE (P1) : réussite 99% contre 100% ; grands jeux 100% contre 100%, temps médian 0.20 s contre 0.54 s.
+- L-BFGS + LM-FB contre L-BFGS-B : réussite 87% contre 73% ; grands jeux 62% contre 24%, temps médian 1.01 s contre 1.02 s.
+- L-BFGS + LM-FB contre LM Fischer-Burmeister : réussite 87% contre 75% ; grands jeux 62% contre 39%, temps médian 1.01 s contre 1.63 s.
+- hybride v2 contre hybride (P1) : réussite 100% contre 100% ; grands jeux 100% contre 100%, temps médian 0.01 s contre 0.01 s.
+- Lagrangien augmenté contre pénalisation quadratique : réussite 86% contre 82% ; grands jeux 65% contre 51%, temps médian 3.58 s contre 8.08 s.
+- extragradient contre gradient simultané : réussite 86% contre 66% ; grands jeux 70% contre 43%, temps médian 0.84 s contre 0.88 s.
+- Les dynamiques de jeu (gradient simultané, extragradient) ne minimisent aucune fonction : elles tournent autour des équilibres mixtes des jeux non à somme nulle ; comparer leur réussite sur 'somme_nulle' et sur les autres familles (fig. 01).
+
+Fichiers : figures dans C:\Users\hamza\OneDrive\Bureau\v\projet_nash_v4\projet_nash\partie1\resultats\figures, texte dans C:\Users\hamza\OneDrive\Bureau\v\projet_nash_v4\projet_nash\partie1\resultats\resultats_execution.txt, mesures dans C:\Users\hamza\OneDrive\Bureau\v\projet_nash_v4\projet_nash\partie1\resultats\banc_essai.json

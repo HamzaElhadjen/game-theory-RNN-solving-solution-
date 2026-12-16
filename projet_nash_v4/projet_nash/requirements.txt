@@ -1,0 +1,8 @@
+# PyTorch avec CUDA s'installe à part (voir README) : il est déjà sur ton PC (torch 2.x + cu126).
+numpy>=1.24
+scipy>=1.11
+matplotlib>=3.7
+scikit-learn>=1.3   # sélecteur appris (partie 2) ; installe aussi joblib (exécution parallèle, partie 1)
+joblib>=1.3
+nashpy>=0.0.40      # comparaison externe (partie 1, § 1.2)
+ipykernel           # exécuter les notebooks dans VS Code

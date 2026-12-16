@@ -1,0 +1,45 @@
+{
+ "K": 16,
+ "tailles": {
+  "8": {
+   "jeux": 5,
+   "eq_reseau": 0.8,
+   "eq_partie1": 3.2,
+   "eq_union": 3.2,
+   "temps_reseau_ms": 76.2051400000928,
+   "temps_partie1_ms": 132.78469999931986
+  },
+  "16": {
+   "jeux": 5,
+   "eq_reseau": 3.4,
+   "eq_partie1": 7.2,
+   "eq_union": 9.6,
+   "temps_reseau_ms": 116.71540000097593,
+   "temps_partie1_ms": 148.27730000033625
+  },
+  "32": {
+   "jeux": 5,
+   "eq_reseau": 1.4,
+   "eq_partie1": 0.6,
+   "eq_union": 2.0,
+   "temps_reseau_ms": 308.9618600002723,
+   "temps_partie1_ms": 251.08364000043366
+  },
+  "64": {
+   "jeux": 5,
+   "eq_reseau": 2.2,
+   "eq_partie1": 1.4,
+   "eq_union": 3.6,
+   "temps_reseau_ms": 2022.849380000116,
+   "temps_partie1_ms": 314.5349199992779
+  },
+  "100": {
+   "jeux": 5,
+   "eq_reseau": 3.0,
+   "eq_partie1": 1.2,
+   "eq_union": 4.2,
+   "temps_reseau_ms": 6321.382579999772,
+   "temps_partie1_ms": 1812.0474000003014
+  }
+ }
+}
